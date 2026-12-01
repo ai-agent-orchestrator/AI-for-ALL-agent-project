@@ -24,6 +24,12 @@
 >
 > **좋든 싫든, 리만 그래프를 보고 나서는 이 길밖에 없다는 것이 받아들여진다.**
 
+<p align="center">
+  <a href="assets/illustrations/humility-loop-graph-flying-car-v3.png">
+    <img src="assets/illustrations/humility-loop-graph-flying-car-v3.png" alt="지금 우리에게 필요한 건 Humility — 과거의 마차 거리에서 현재의 변곡점을 지나 Compounding Loop + Graph의 세계로" width="100%">
+  </a>
+</p>
+
 [원본 PowerPoint 다운로드](Ground_Rule_Original_2slides_KO_EN.pptx?raw=true)
 
 <p align="center">
