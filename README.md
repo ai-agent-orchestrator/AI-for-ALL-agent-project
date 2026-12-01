@@ -1,4 +1,4 @@
-# Ground rule
+# Evolution
 
 <p align="center">
   <a href="assets/ground-rule/slide-1.png">
@@ -13,3 +13,25 @@
 </p>
 
 [원본 PowerPoint 다운로드](Ground_Rule_Original_2slides_KO_EN.pptx?raw=true)
+
+<p align="center">
+  <a href="assets/ground-rule/slide-3.png">
+    <img src="assets/ground-rule/slide-3.png" alt="Evolution 3 — PM 개인의 역량에서 HITL + AI의 Compounding 구조로" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="assets/ground-rule/slide-4.png">
+    <img src="assets/ground-rule/slide-4.png" alt="Evolution 4 — Compounding Loop + Graph" width="100%">
+  </a>
+</p>
+
+[Evolution PowerPoint 다운로드](Ground_Rule_Evolution_Compounding_KO_EN.pptx?raw=true)
+
+<p align="center">
+  <a href="assets/ground-rule/slide-5.png">
+    <img src="assets/ground-rule/slide-5.png" alt="Evolution 5 — 이전 AI Technical PM Operating Principles 10개" width="100%">
+  </a>
+</p>
+
+[이전 Operating Principles PowerPoint 다운로드](AI_Technical_PM_Operating_Principles_Previous.pptx?raw=true)
