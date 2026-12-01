@@ -47,3 +47,5 @@
 </p>
 
 [이전 Operating Principles PowerPoint 다운로드](AI_Technical_PM_Operating_Principles_Previous.pptx?raw=true)
+
+[이전 PM Operating Principles 자세히 보기](https://github.com/ai-agent-orchestrator/ai-technical-pm-checklist)
