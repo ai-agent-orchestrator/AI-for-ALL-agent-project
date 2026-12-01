@@ -16,11 +16,13 @@
 
 > 이미 AI가 AI를 개발하는 **Acceleration Stage**에 들어왔다. 전체 수학자가 AI의 리만가설 풀이를 이해하지 못하는 시점이다.
 >
-> 하던 대로의 HITL을 버리고, **designed + grilled + feedbacked Loop + Graph의 일부로 들어가야 한다.** 개발은 처음부터 이렇게 디자인되어야 한다. 사람은 판단과 책임을 맡고, AI와 전 과정을 함께 설계하고 실행하며 검증한다.
+> 하던 대로의 HITL을 버리고, **designed + grilled + feedbacked Loop + Graph의 일부로 들어가야 한다.** 개발은 처음부터 이렇게 디자인되어야 한다.
 >
-> 그렇게 설계하고 나면, 남들 5~6명이 프로젝트 1개를 할 때 나는 혼자서 AI와 함께 3개를 개발할 수 있게 된다. 그 기반은 **Compounding Loop + Graph**다.
+> 사람은 **AI와 함께 짠 Loop + Graph 안에서 Insight와 판단**을 맡고, AI와 전 과정을 함께 설계하고 실행하며 검증한다. 이를 통해 **Compounding되는 구조**를 유지한다.
 >
-> **좋든 싫든, 이 길을 가는 게 맞다.**
+> 이 **Compounding Loop + Graph**라는 **Foundation의 궤도**를 지킬 때, 남들 5~6명이 프로젝트 1개를 할 때 나는 혼자서 AI와 함께 3개를 개발할 수 있게 된다.
+>
+> **좋든 싫든, 리만 그래프를 보고 나서는 이 길밖에 없다는 것이 받아들여진다.**
 
 [원본 PowerPoint 다운로드](Ground_Rule_Original_2slides_KO_EN.pptx?raw=true)
 
