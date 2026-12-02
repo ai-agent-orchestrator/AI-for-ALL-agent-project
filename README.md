@@ -12,8 +12,6 @@
 
 ### 개발·상업화 순서
 
-[기존 10가지 개발 원칙](https://github.com/ai-agent-orchestrator/ai-technical-pm-checklist#ai-technical-pm-operating-principles) → [**designed + grilled + feedbacked Loop + Graph**](https://github.com/ai-agent-orchestrator/ai-agent-orchestrator/blob/main/README.md)
-
 | 순서 | 프로젝트·저장소 | 공개 범위 |
 |---|---|---|
 | **1차 · 개인 Agent** | [**AI-for-ALL-agent-project**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project) | 공개 |
@@ -21,15 +19,6 @@
 | **3차 · Legal AI** | [**legal-ai-intake-final**](https://github.com/ai-agent-orchestrator/legal-ai-intake-final) | 비공개 · 상업화 |
 
 Legal AI 개발 기반: [legal-ai-intake-system](https://github.com/ai-agent-orchestrator/legal-ai-intake-system) → [legal-intake-fastapi-lab](https://github.com/ai-agent-orchestrator/legal-intake-fastapi-lab) → [langchain-rag-research-agent](https://github.com/ai-agent-orchestrator/langchain-rag-research-agent).
-
-<p align="center">
-  Crazy about Loop + Graph.<br>
-  24/7 for two months.
-</p>
-
-<p align="center">A metamorphosis toward the singularity.</p>
-
-<p align="center"><strong>Chosen. NOT forced.</strong></p>
 
 # Evolution
 
