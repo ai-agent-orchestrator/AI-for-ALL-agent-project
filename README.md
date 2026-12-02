@@ -12,6 +12,12 @@ A foundation that compounds—toward a launch every month.
 
 After seeing the Riemann graph, this is the only way forward for me.
 
+<p align="center">
+  <a href="assets/illustrations/loop-graph-roadmap.png">
+    <img src="assets/illustrations/loop-graph-roadmap.png" alt="Loop+Graph 로드맵 — 1차 개인 agent에서 2차·3차 상업화까지" width="100%">
+  </a>
+</p>
+
 # Evolution
 
 <p align="center">
