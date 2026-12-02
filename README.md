@@ -4,19 +4,20 @@
   </a>
 </p>
 
-**Singularity arrives.**
-
-One builder. A Compounding Loop + Graph. Three projects.<br>
-While teams of five or six prepare for one, I build three with AI.<br>
-A foundation that compounds—toward a launch every month.
-
-After seeing the Riemann graph, this is the only way forward for me.
-
 <p align="center">
   <a href="assets/illustrations/loop-graph-roadmap.png">
     <img src="assets/illustrations/loop-graph-roadmap.png" alt="Loop+Graph 로드맵 — 1차 개인 agent에서 2차·3차 상업화까지" width="100%">
   </a>
 </p>
+
+<p align="center">
+  Crazy about Loop + Graph.<br>
+  24/7 for two months.
+</p>
+
+<p align="center">A metamorphosis toward the singularity.</p>
+
+<p align="center"><strong>Chosen. NOT forced.</strong></p>
 
 # Evolution
 
