@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="assets/illustrations/2026-penguin-loop-graph.png">
+    <img src="assets/illustrations/2026-penguin-loop-graph.png" alt="2026 Penguin — 레몬색 왕관과 웃는 눈, 광선검과 Loop + Graph 방패" width="100%">
+  </a>
+</p>
+
 # Evolution
 
 <p align="center">
@@ -41,11 +47,7 @@
 
 </details>
 
-<p align="center">
-  <a href="assets/illustrations/2026-penguin-loop-graph.png">
-    <img src="assets/illustrations/2026-penguin-loop-graph.png" alt="2026 Penguin — 레몬색 왕관과 웃는 눈, 광선검과 Loop + Graph 방패" width="100%">
-  </a>
-</p>
+
 
 [원본 PowerPoint 다운로드](Ground_Rule_Original_2slides_KO_EN.pptx?raw=true)
 
