@@ -42,8 +42,8 @@
 </details>
 
 <p align="center">
-  <a href="assets/illustrations/humility-loop-graph-flying-car-v3.png">
-    <img src="assets/illustrations/humility-loop-graph-flying-car-v3.png" alt="지금 우리에게 필요한 건 Humility — 과거의 마차 거리에서 현재의 변곡점을 지나 Compounding Loop + Graph의 세계로" width="100%">
+  <a href="assets/illustrations/2026-penguin-loop-graph.png">
+    <img src="assets/illustrations/2026-penguin-loop-graph.png" alt="2026 Penguin — 레몬색 왕관과 웃는 눈, 광선검과 Loop + Graph 방패" width="100%">
   </a>
 </p>
 
