@@ -14,7 +14,7 @@
 
 | 순서 | 프로젝트·저장소 | 공개 범위 |
 |---|---|---|
-| **1차 · 개인 Agent** | [**AI-for-ALL-agent-project**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project) | 공개 |
+| **1차 · 개인 Agent** | [**AI-for-ALL-agent-project**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project)<br>↳ [**AI glasses security guard**](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard) | 공개 |
 | **2차 · Medical AI** | [**medical-Psychiatry**](https://github.com/ai-agent-orchestrator/medical-Psychiatry) | 비공개 · 상업화 |
 | **3차 · Legal AI** | [**legal-ai-intake-final**](https://github.com/ai-agent-orchestrator/legal-ai-intake-final) | 비공개 · 상업화 |
 
