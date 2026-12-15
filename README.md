@@ -1,55 +1,17 @@
-<p align="center">
-  <a href="assets/illustrations/2026-penguin-driver.png">
-    <img src="assets/illustrations/2026-penguin-driver.png" alt="Singularity arrives — 펭귄 드라이버와 Compounding Loop + Graph의 세계로" width="100%">
-  </a>
-</p>
+# South Korea's AI Agent Market
 
-<p align="center">
-  <a href="assets/illustrations/loop-graph-roadmap.png">
-    <img src="assets/illustrations/loop-graph-roadmap.png" alt="Loop+Graph 로드맵 — 1차 개인 agent에서 2차·3차 상업화까지" width="100%">
-  </a>
-</p>
+[Download the PowerPoint (.pptx)](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project/raw/refs/heads/main/assets/market-brief/south-korea-ai-agent-market-dark.pptx)
 
-### 개발·상업화 순서
+[![Slide 1 — South Korea's AI Agent Market](assets/market-brief/slide-01.jpg)](assets/market-brief/slide-01.jpg)
 
-| 순서 | 프로젝트·저장소 | 공개 범위 |
-|---|---|---|
-| **1차 · 개인 Agent** | [**AI-for-ALL-agent-project**](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project)<br>↳ [**AI glasses security guard**](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard) | 공개 |
-| **2차 · Medical AI** | [**medical-Psychiatry**](https://github.com/ai-agent-orchestrator/medical-Psychiatry) | 비공개 · 상업화 |
-| **3차 · Legal AI** | [**legal-ai-intake-final**](https://github.com/ai-agent-orchestrator/legal-ai-intake-final) | 비공개 · 상업화 |
+[![Slide 2 — Korea puts AI agents on everyday channels](assets/market-brief/slide-02.png)](assets/market-brief/slide-02.png)
 
-Legal AI 개발 기반: [legal-ai-intake-system](https://github.com/ai-agent-orchestrator/legal-ai-intake-system) → [legal-intake-fastapi-lab](https://github.com/ai-agent-orchestrator/legal-intake-fastapi-lab) → [langchain-rag-research-agent](https://github.com/ai-agent-orchestrator/langchain-rag-research-agent).
+[![Slide 3 — Free agents and AI glasses reach consumers](assets/market-brief/slide-03.png)](assets/market-brief/slide-03.png)
 
-# Evolution
+[![Slide 4 — Penguin Coach moves AI processing to the phone](assets/market-brief/slide-04.png)](assets/market-brief/slide-04.png)
 
-<p align="center">
-  <a href="assets/ground-rule/slide-1.png">
-    <img src="assets/ground-rule/slide-1.png" alt="Ground rule 1 — 시장 변화와 개발 원칙" width="100%">
-  </a>
-</p>
+[![Slide 5 — What the Korean launch tells us so far](assets/market-brief/slide-05.png)](assets/market-brief/slide-05.png)
 
-<p align="center">
-  <a href="assets/ground-rule/slide-2.png">
-    <img src="assets/ground-rule/slide-2.png" alt="Ground rule 2 — 새로운 Ground Rule" width="100%">
-  </a>
-</p>
+[![Slide 6 — Where international businesses can compete](assets/market-brief/slide-06.png)](assets/market-brief/slide-06.png)
 
-<p align="center">
-  <a href="assets/ground-rule/slide-3.png">
-    <img src="assets/ground-rule/slide-3.png" alt="Evolution 3 — PM 개인의 역량에서 HITL + AI의 Compounding 구조로" width="100%">
-  </a>
-</p>
-
-<p align="center">
-  <a href="assets/ground-rule/slide-4.png">
-    <img src="assets/ground-rule/slide-4.png" alt="Evolution 4 — Compounding Loop + Graph" width="100%">
-  </a>
-</p>
-
-<p align="center">
-  <a href="assets/ground-rule/slide-5.png">
-    <img src="assets/ground-rule/slide-5.png" alt="Evolution 5 — 이전 AI Technical PM Operating Principles 10개" width="100%">
-  </a>
-</p>
-
-⭐ [이전 10개 Operating Rules 세부내용 자세히 보기](https://github.com/ai-agent-orchestrator/ai-technical-pm-checklist#ai-technical-pm-operating-principles)
+[![Slide 7 — What to verify before funding a wearable pilot](assets/market-brief/slide-07.png)](assets/market-brief/slide-07.png)
