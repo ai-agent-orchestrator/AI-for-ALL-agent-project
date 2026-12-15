@@ -22,7 +22,7 @@
 
 ## ⭐ [Penguin Coach 개발 페이지](https://github.com/ai-agent-orchestrator/ai-glasses-security-guard)
 
-[Download the English PowerPoint (.pptx)](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project/raw/refs/heads/main/assets/penguin-coach-en/penguin-coach-presentation-en.pptx)
+[Download the English PowerPoint (.pptx)](https://github.com/ai-agent-orchestrator/AI-for-ALL-agent-project/raw/refs/heads/main/assets/penguin-coach-en/PenguinCoach-English.pptx)
 
 **[Join Closed Beta Group (10 sec)](https://groups.google.com/u/2/g/penguincoach-testers)** · [penguincoach.ai@gmail.com](mailto:penguincoach.ai@gmail.com)
 
